@@ -1,5 +1,4 @@
 import java.util.Arrays;
-
 public class MergeSort {
     public void sort(int[] array){
         if(array.length<2)
